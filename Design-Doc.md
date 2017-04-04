@@ -1,0 +1,1 @@
+Standard character size: 32 pixels high
